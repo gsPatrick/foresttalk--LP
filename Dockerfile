@@ -9,7 +9,7 @@ WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 # Variáveis NEXT_PUBLIC_* são embutidas no build: defina-as no Easypanel como "Build Args"
-# (links das lojas e NEXT_PUBLIC_SITE_URL com o endereço do site, ex.: https://seudominio.com.br) e refaça o deploy quando mudarem.
+# (links das lojas; NEXT_PUBLIC_SITE_URL é opcional, o padrão é https://www.foresttalk.com.br) e refaça o deploy quando mudarem.
 ARG NEXT_PUBLIC_PLAY_STORE_URL=""
 ARG NEXT_PUBLIC_APP_STORE_URL=""
 ARG NEXT_PUBLIC_SITE_URL=""
