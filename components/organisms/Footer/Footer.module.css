@@ -3,3 +3,4 @@
 .links { display: flex; flex-wrap: wrap; gap: 8px 24px; font-weight: 800; font-size: 15px; }
 .links a { opacity: 0.85; } .links a:hover { opacity: 1; color: var(--sun); }
 .copy { width: 100%; font-size: 13px; opacity: 0.6; font-weight: 700; }
+.legal { width: 100%; font-size: 14px; font-weight: 700; }

@@ -11,7 +11,7 @@ export default function GameCards() {
         <header className={styles.head}>
           <p className={styles.kicker}>5 jogos</p>
           <h2 className={`chunk h2 ${styles.title}`}>Cinco jeitos de aprender</h2>
-          <p className={styles.sub}>Cada jogo treina uma habilidade. Todos com 250 fases por idioma, do básico ao avançado.</p>
+          <p className={styles.sub}>Cada jogo treina uma habilidade. Todos com 500 fases por idioma, do básico ao avançado.</p>
         </header>
         <ul className={styles.grid} ref={ref} data-reveal>
           {GAMES.map((g, i) => (

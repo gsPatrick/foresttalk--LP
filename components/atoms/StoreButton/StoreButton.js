@@ -1,3 +1,4 @@
+import { linkProps } from "@/lib/site";
 import styles from "./StoreButton.module.css";
 
 export const ICONS = {
@@ -27,8 +28,7 @@ export default function StoreButton({ store, href, light = false }) {
     <a
       href={href}
       className={`${styles.btn} ${light ? styles.light : ""}`}
-      target="_blank"
-      rel="noopener noreferrer"
+      {...linkProps(href)}
       aria-label={`${c.small} ${c.big}`}
     >
       <span className={styles.icon}>{ICONS[store]}</span>

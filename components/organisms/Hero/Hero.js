@@ -27,7 +27,7 @@ export default function Hero() {
             Aprenda idiomas <span className="sun">jogando.</span>
           </h1>
           <p className={styles.lead}>
-            9 idiomas, 5 jogos e 250 fases em cada um. Professores 3D conversam com você, palavra por palavra, sem pressão.
+            13 idiomas, 5 jogos e 500 fases em cada um. Professor de IA, músicas e uma coleção de animais, palavra por palavra, sem pressão.
           </p>
           <StoreButtons className={styles.stores} />
           <ul className={styles.proof}>

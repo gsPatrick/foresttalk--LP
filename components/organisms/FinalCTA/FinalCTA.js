@@ -11,7 +11,7 @@ export default function FinalCTA() {
       <div className={`container ${styles.inner}`}>
         <img src="/characters/leao_rei.webp" alt="Leão Rei, mascote do Forest Talk" width={150} height={145} className={styles.lion} />
         <h2 className={`chunk h2 ${styles.title}`}>Sua floresta de <span className="sun">idiomas</span> te espera</h2>
-        <p className={styles.sub}>Baixe grátis e comece a primeira fase agora.</p>
+        <p className={styles.sub}>Baixe grátis e comece a primeira fase. Os links das lojas serão liberados assim que o app for publicado.</p>
         <StoreButtons className={styles.buttons} />
       </div>
       <ForestScene className={styles.scene} />

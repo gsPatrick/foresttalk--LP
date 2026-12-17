@@ -34,7 +34,7 @@ export default function Teachers3D() {
       <div className={`container ${styles.head}`}>
         <p className={styles.kicker}>Professores 3D</p>
         <h2 className="chunk h2">Converse de verdade, por voz</h2>
-        <p className={styles.sub}>Dois professores em 3D conversam com você, em 9 idiomas, no seu ritmo.</p>
+        <p className={styles.sub}>Dois professores em 3D conversam com você, em 13 idiomas, no seu ritmo. Recurso Premium.</p>
       </div>
       <div className={`container ${styles.grid}`}>
         {TEACHERS.map((t, i) => (

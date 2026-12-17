@@ -3,6 +3,7 @@ import Hero from "@/components/organisms/Hero/Hero";
 import LanguagesBand from "@/components/organisms/LanguagesBand/LanguagesBand";
 import LionIntro from "@/components/organisms/LionIntro/LionIntro";
 import GameCards from "@/components/organisms/GameCards/GameCards";
+import FeaturesSection from "@/components/organisms/FeaturesSection/FeaturesSection";
 import Teachers3D from "@/components/organisms/Teachers3D/Teachers3D";
 import Journey from "@/components/organisms/Journey/Journey";
 import AnimalsRibbon from "@/components/organisms/AnimalsRibbon/AnimalsRibbon";
@@ -24,6 +25,7 @@ export default function Page() {
         <LionIntro />
         <GameCards />
         <Teachers3D />
+        <FeaturesSection />
         <Journey />
         <AnimalsRibbon />
         <PlansSection />

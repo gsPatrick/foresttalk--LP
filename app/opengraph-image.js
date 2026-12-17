@@ -19,7 +19,7 @@ export default async function Image() {
             <span>Aprenda idiomas</span>
             <span style={{ color: "#ffcb3d" }}>jogando.</span>
           </div>
-          <div style={{ display: "flex", marginTop: 26, fontSize: 34, fontWeight: 800, color: "#0b3a52" }}>9 idiomas · 5 jogos · 250 fases cada</div>
+          <div style={{ display: "flex", marginTop: 26, fontSize: 34, fontWeight: 800, color: "#0b3a52" }}>13 idiomas · 5 jogos · 500 fases cada</div>
         </div>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={src} width={480} height={480} alt="" style={{ position: "absolute", right: 40, bottom: 30 }} />

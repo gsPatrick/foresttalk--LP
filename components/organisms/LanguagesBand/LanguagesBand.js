@@ -5,7 +5,7 @@ export default function LanguagesBand() {
   const loop = [...LANGUAGES, ...LANGUAGES];
   return (
     <section className={styles.band} id="idiomas" aria-label="Idiomas disponíveis">
-      <p className={styles.kicker}>9 idiomas para escolher</p>
+      <p className={styles.kicker}>13 idiomas para escolher</p>
       <div className={styles.track}>
         <ul className={styles.row}>
           {loop.map((l, i) => (
